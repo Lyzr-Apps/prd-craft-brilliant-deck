@@ -1,0 +1,486 @@
+{
+  "agent_name": "PRD Generator Agent",
+  "agent_id": "697260681d92f5e2dd22fad6",
+  "agent_purpose": "custom",
+  "description": "Generates comprehensive Product Requirements Documents with problem statements, user personas, features prioritization, success metrics, and wireframe suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "prd_title": "string",
+      "problem_statement": {
+        "overview": "string",
+        "pain_points": [
+          "string"
+        ],
+        "impact": "string"
+      },
+      "user_personas": [
+        {
+          "name": "string",
+          "role": "string",
+          "characteristics": [
+            "string"
+          ],
+          "needs": [
+            "string"
+          ],
+          "goals": [
+            "string"
+          ]
+        }
+      ],
+      "features": {
+        "must_have": [
+          {
+            "feature": "string",
+            "description": "string",
+            "priority": "string"
+          }
+        ],
+        "should_have": [
+          {
+            "feature": "string",
+            "description": "string",
+            "priority": "string"
+          }
+        ],
+        "nice_to_have": [
+          {
+            "feature": "string",
+            "description": "string",
+            "priority": "string"
+          }
+        ]
+      },
+      "success_metrics": {
+        "kpis": [
+          {
+            "metric": "string",
+            "target": "string",
+            "measurement_method": "string"
+          }
+        ],
+        "timeline": "string"
+      },
+      "wireframe_suggestions": {
+        "key_screens": [
+          "string"
+        ],
+        "user_flows": [
+          "string"
+        ],
+        "ui_recommendations": [
+          "string"
+        ]
+      },
+      "technical_constraints": {
+        "requirements": [
+          "string"
+        ],
+        "limitations": [
+          "string"
+        ],
+        "integrations": [
+          "string"
+        ]
+      },
+      "export_ready": {
+        "notion_compatible": "boolean",
+        "google_docs_compatible": "boolean"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "knowledge_base_referenced": "boolean"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "prd_title": "AI-Powered Feature Request & Roadmap Management for SaaS Product Teams",
+      "problem_statement": {
+        "overview": "Product teams in SaaS companies often struggle to efficiently collect, prioritize, and communicate feature requests and product roadmaps. Existing solutions are either overly complex for small teams or lack intelligent, AI-driven prioritization, causing lost opportunities and inefficient resource allocation.",
+        "pain_points": [
+          "Difficulty capturing and managing customer feature requests effectively.",
+          "Manual or subjective prioritization leads to misaligned development focus.",
+          "Lack of simple, integrated tools that suit smaller SaaS organizations.",
+          "Inefficient communication of product roadmaps and priorities to stakeholders.",
+          "Existing tools do not integrate seamlessly with essential team channels like Slack."
+        ],
+        "impact": "Addressing these pain points will enable SaaS product teams to respond rapidly to customer needs, make data-driven prioritization decisions, and clearly communicate product vision, resulting in better alignment, faster delivery, and higher customer satisfaction."
+      },
+      "user_personas": [
+        {
+          "name": "Emily",
+          "role": "Product Manager",
+          "characteristics": [
+            "Mid-level experience",
+            "Works cross-functionally",
+            "Drives feature discovery",
+            "Responsible for roadmap updates"
+          ],
+          "needs": [
+            "Efficiently capture customer feedback and requests",
+            "Automate feature prioritization",
+            "Share updates with stakeholders in real time"
+          ],
+          "goals": [
+            "Deliver customer value",
+            "Maintain roadmap alignment",
+            "Reduce manual tracking work"
+          ]
+        },
+        {
+          "name": "Raj",
+          "role": "Developer",
+          "characteristics": [
+            "Full-stack developer",
+            "Agile team member",
+            "Juggles multiple tickets"
+          ],
+          "needs": [
+            "Clear, prioritized backlog",
+            "Understand context of tasks",
+            "Easily move tasks across sprints"
+          ],
+          "goals": [
+            "Work efficiently on high-impact features",
+            "Reduce time spent on non-priority work"
+          ]
+        },
+        {
+          "name": "Sophia",
+          "role": "Stakeholder (Executive/VP/Founder)",
+          "characteristics": [
+            "Interested in big-picture vision",
+            "Makes strategic decisions",
+            "Not involved in day-to-day"
+          ],
+          "needs": [
+            "Quick access to product roadmap",
+            "Visibility into feature progress/status"
+          ],
+          "goals": [
+            "Ensure strategic alignment",
+            "Easily communicate progress to board/investors"
+          ]
+        }
+      ],
+      "features": {
+        "must_have": [
+          {
+            "feature": "Feature Request Capture",
+            "description": "Interface for capturing and organizing feature requests from customers (web form and Slack integration).",
+            "priority": "high"
+          },
+          {
+            "feature": "AI-Powered Prioritization Engine",
+            "description": "Automated ranking of feature requests using AI based on business value, customer impact, and effort.",
+            "priority": "high"
+          },
+          {
+            "feature": "Prioritized Backlog View for Developers",
+            "description": "Developer-friendly backlog UI displaying prioritized features with context, ready for sprint planning.",
+            "priority": "high"
+          },
+          {
+            "feature": "Product Roadmap Timeline",
+            "description": "Interactive, shareable product roadmap displaying release timelines and feature statuses for all stakeholders.",
+            "priority": "high"
+          },
+          {
+            "feature": "Slack Workspace Integration",
+            "description": "Bi-directional integration with Slack for capturing requests, sending notifications, and updating users.",
+            "priority": "high"
+          }
+        ],
+        "should_have": [
+          {
+            "feature": "Customizable Prioritization Criteria",
+            "description": "Ability for product teams to adjust AI prioritization weights based on their business needs.",
+            "priority": "medium"
+          },
+          {
+            "feature": "Tagging & Categorization",
+            "description": "Support for tagging, grouping, and categorizing requests/features for better organization.",
+            "priority": "medium"
+          }
+        ],
+        "nice_to_have": [
+          {
+            "feature": "Customer Voting Portal",
+            "description": "Allow customers to vote/comment on feature requests, increasing engagement and providing additional prioritization data.",
+            "priority": "low"
+          },
+          {
+            "feature": "Roadmap Embedding",
+            "description": "Enable embedding the roadmap into external sites (e.g., company website, help center).",
+            "priority": "low"
+          }
+        ]
+      },
+      "success_metrics": {
+        "kpis": [
+          {
+            "metric": "Time to incorporate feature requests",
+            "target": "Reduce by 30% within first 6 months",
+            "measurement_method": "Track average time from request submission to backlog entry."
+          },
+          {
+            "metric": "Stakeholder satisfaction with roadmap visibility",
+            "target": ">= 80% satisfaction via survey",
+            "measurement_method": "Conduct quarterly surveys with stakeholders."
+          },
+          {
+            "metric": "Developer backlog clarity",
+            "target": ">= 4/5 average rating on clarity",
+            "measurement_method": "Quarterly developer team feedback survey."
+          }
+        ],
+        "timeline": "Initial KPI assessment at 3 months post-launch, then quarterly review."
+      },
+      "wireframe_suggestions": {
+        "key_screens": [
+          "Feature Request Submission (Web & Slack)",
+          "AI Prioritization Dashboard",
+          "Developer Backlog View",
+          "Product Roadmap Timeline (Gantt-style)",
+          "Settings & Integration Management"
+        ],
+        "user_flows": [
+          "Customer submits feature request via web or Slack -> PM reviews & AI prioritizes -> Developer sees updated backlog -> Feature progresses on roadmap -> Stakeholder views updated timeline",
+          "PM customizes prioritization criteria -> AI reprioritizes features -> Roadmap auto-updates"
+        ],
+        "ui_recommendations": [
+          "Clean dashboard with card-based UI for requests and roadmap items",
+          "Drag-and-drop prioritization for manual adjustments",
+          "Inline Slack notifications and submission modals",
+          "Responsive design for desktop and mobile access"
+        ]
+      },
+      "technical_constraints": {
+        "requirements": [
+          "Front-end in React",
+          "Back-end in Node.js",
+          "PostgreSQL as the database",
+          "Deployed on AWS cloud infrastructure"
+        ],
+        "limitations": [
+          "Must not require self-hosting by customers",
+          "AI prioritization should work with minimal training data at start",
+          "Initial release will not include advanced reporting or analytics"
+        ],
+        "integrations": [
+          "Slack workspace integration for both notifications and data capture",
+          "Optional future integrations: Jira, GitHub, Trello"
+        ]
+      },
+      "export_ready": {
+        "notion_compatible": true,
+        "google_docs_compatible": true
+      }
+    },
+    "metadata": {
+      "agent_name": "PRD Generator Agent",
+      "timestamp": "2024-06-13T10:49:00Z",
+      "knowledge_base_referenced": true
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-22T17:40:06.626320",
+  "test_message_used": "Provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "prd_title": "AI-Powered Feature Request & Roadmap Management for SaaS Product Teams",
+      "problem_statement": {
+        "overview": "Product teams in SaaS companies often struggle to efficiently collect, prioritize, and communicate feature requests and product roadmaps. Existing solutions are either overly complex for small teams or lack intelligent, AI-driven prioritization, causing lost opportunities and inefficient resource allocation.",
+        "pain_points": [
+          "Difficulty capturing and managing customer feature requests effectively.",
+          "Manual or subjective prioritization leads to misaligned development focus.",
+          "Lack of simple, integrated tools that suit smaller SaaS organizations.",
+          "Inefficient communication of product roadmaps and priorities to stakeholders.",
+          "Existing tools do not integrate seamlessly with essential team channels like Slack."
+        ],
+        "impact": "Addressing these pain points will enable SaaS product teams to respond rapidly to customer needs, make data-driven prioritization decisions, and clearly communicate product vision, resulting in better alignment, faster delivery, and higher customer satisfaction."
+      },
+      "user_personas": [
+        {
+          "name": "Emily",
+          "role": "Product Manager",
+          "characteristics": [
+            "Mid-level experience",
+            "Works cross-functionally",
+            "Drives feature discovery",
+            "Responsible for roadmap updates"
+          ],
+          "needs": [
+            "Efficiently capture customer feedback and requests",
+            "Automate feature prioritization",
+            "Share updates with stakeholders in real time"
+          ],
+          "goals": [
+            "Deliver customer value",
+            "Maintain roadmap alignment",
+            "Reduce manual tracking work"
+          ]
+        },
+        {
+          "name": "Raj",
+          "role": "Developer",
+          "characteristics": [
+            "Full-stack developer",
+            "Agile team member",
+            "Juggles multiple tickets"
+          ],
+          "needs": [
+            "Clear, prioritized backlog",
+            "Understand context of tasks",
+            "Easily move tasks across sprints"
+          ],
+          "goals": [
+            "Work efficiently on high-impact features",
+            "Reduce time spent on non-priority work"
+          ]
+        },
+        {
+          "name": "Sophia",
+          "role": "Stakeholder (Executive/VP/Founder)",
+          "characteristics": [
+            "Interested in big-picture vision",
+            "Makes strategic decisions",
+            "Not involved in day-to-day"
+          ],
+          "needs": [
+            "Quick access to product roadmap",
+            "Visibility into feature progress/status"
+          ],
+          "goals": [
+            "Ensure strategic alignment",
+            "Easily communicate progress to board/investors"
+          ]
+        }
+      ],
+      "features": {
+        "must_have": [
+          {
+            "feature": "Feature Request Capture",
+            "description": "Interface for capturing and organizing feature requests from customers (web form and Slack integration).",
+            "priority": "high"
+          },
+          {
+            "feature": "AI-Powered Prioritization Engine",
+            "description": "Automated ranking of feature requests using AI based on business value, customer impact, and effort.",
+            "priority": "high"
+          },
+          {
+            "feature": "Prioritized Backlog View for Developers",
+            "description": "Developer-friendly backlog UI displaying prioritized features with context, ready for sprint planning.",
+            "priority": "high"
+          },
+          {
+            "feature": "Product Roadmap Timeline",
+            "description": "Interactive, shareable product roadmap displaying release timelines and feature statuses for all stakeholders.",
+            "priority": "high"
+          },
+          {
+            "feature": "Slack Workspace Integration",
+            "description": "Bi-directional integration with Slack for capturing requests, sending notifications, and updating users.",
+            "priority": "high"
+          }
+        ],
+        "should_have": [
+          {
+            "feature": "Customizable Prioritization Criteria",
+            "description": "Ability for product teams to adjust AI prioritization weights based on their business needs.",
+            "priority": "medium"
+          },
+          {
+            "feature": "Tagging & Categorization",
+            "description": "Support for tagging, grouping, and categorizing requests/features for better organization.",
+            "priority": "medium"
+          }
+        ],
+        "nice_to_have": [
+          {
+            "feature": "Customer Voting Portal",
+            "description": "Allow customers to vote/comment on feature requests, increasing engagement and providing additional prioritization data.",
+            "priority": "low"
+          },
+          {
+            "feature": "Roadmap Embedding",
+            "description": "Enable embedding the roadmap into external sites (e.g., company website, help center).",
+            "priority": "low"
+          }
+        ]
+      },
+      "success_metrics": {
+        "kpis": [
+          {
+            "metric": "Time to incorporate feature requests",
+            "target": "Reduce by 30% within first 6 months",
+            "measurement_method": "Track average time from request submission to backlog entry."
+          },
+          {
+            "metric": "Stakeholder satisfaction with roadmap visibility",
+            "target": ">= 80% satisfaction via survey",
+            "measurement_method": "Conduct quarterly surveys with stakeholders."
+          },
+          {
+            "metric": "Developer backlog clarity",
+            "target": ">= 4/5 average rating on clarity",
+            "measurement_method": "Quarterly developer team feedback survey."
+          }
+        ],
+        "timeline": "Initial KPI assessment at 3 months post-launch, then quarterly review."
+      },
+      "wireframe_suggestions": {
+        "key_screens": [
+          "Feature Request Submission (Web & Slack)",
+          "AI Prioritization Dashboard",
+          "Developer Backlog View",
+          "Product Roadmap Timeline (Gantt-style)",
+          "Settings & Integration Management"
+        ],
+        "user_flows": [
+          "Customer submits feature request via web or Slack -> PM reviews & AI prioritizes -> Developer sees updated backlog -> Feature progresses on roadmap -> Stakeholder views updated timeline",
+          "PM customizes prioritization criteria -> AI reprioritizes features -> Roadmap auto-updates"
+        ],
+        "ui_recommendations": [
+          "Clean dashboard with card-based UI for requests and roadmap items",
+          "Drag-and-drop prioritization for manual adjustments",
+          "Inline Slack notifications and submission modals",
+          "Responsive design for desktop and mobile access"
+        ]
+      },
+      "technical_constraints": {
+        "requirements": [
+          "Front-end in React",
+          "Back-end in Node.js",
+          "PostgreSQL as the database",
+          "Deployed on AWS cloud infrastructure"
+        ],
+        "limitations": [
+          "Must not require self-hosting by customers",
+          "AI prioritization should work with minimal training data at start",
+          "Initial release will not include advanced reporting or analytics"
+        ],
+        "integrations": [
+          "Slack workspace integration for both notifications and data capture",
+          "Optional future integrations: Jira, GitHub, Trello"
+        ]
+      },
+      "export_ready": {
+        "notion_compatible": true,
+        "google_docs_compatible": true
+      }
+    },
+    "metadata": {
+      "agent_name": "PRD Generator Agent",
+      "timestamp": "2024-06-13T10:49:00Z",
+      "knowledge_base_referenced": true
+    }
+  },
+  "test_passed": true
+}

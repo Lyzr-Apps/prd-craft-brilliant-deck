@@ -1,0 +1,76 @@
+{
+  "workflow_type": "single_agent",
+  "application_name": "PRD Generator",
+  "application_purpose": "Transforms user stories, market needs, and technical constraints into comprehensive Product Requirements Documents",
+  "agents": [
+    {
+      "agent_id": "697260681d92f5e2dd22fad6",
+      "agent_name": "PRD Generator Agent",
+      "agent_type": "single",
+      "description": "Ingests user stories, market needs, and technical constraints; references past PRDs via knowledge base for context and best practices; generates comprehensive structured PRD with problem statement, user personas, features prioritization, success metrics, and wireframe suggestions; formats output for export to Notion or Google Docs",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "69726049115a3970d1741b90",
+      "rag_name": "pastprdsru1x",
+      "integrations": [
+        {
+          "name": "notion",
+          "source": "composio",
+          "actions": ["NOTION_CREATE_NOTION_PAGE", "NOTION_ADD_PAGE_CONTENT"]
+        },
+        {
+          "name": "googledocs",
+          "source": "composio",
+          "actions": ["GOOGLEDOCS_CREATE_DOCUMENT", "GOOGLEDOCS_UPDATE_DOCUMENT"]
+        }
+      ],
+      "response_schema_file": "response_schemas/prd_generator_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "Past PRDs",
+      "description": "Collection of past successful PRD documents and templates for reference",
+      "rag_id": "69726049115a3970d1741b90",
+      "collection_name": "pastprdsru1x"
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Input (Stories, Needs, Constraints)",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "prd_generator_agent",
+        "type": "Agent",
+        "label": "PRD Generator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "697260681d92f5e2dd22fad6"
+      },
+      {
+        "id": "prd_output",
+        "type": "Output",
+        "label": "Structured PRD Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "prd_generator_agent"
+      },
+      {
+        "source": "prd_generator_agent",
+        "target": "prd_output"
+      }
+    ]
+  },
+  "created_at": "2026-01-22T00:00:00Z",
+  "status": "complete"
+}

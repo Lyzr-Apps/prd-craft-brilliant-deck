@@ -1,0 +1,47 @@
+{
+  "workflow_type": "single_agent",
+  "application_name": "PRD Generator",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Input (Stories, Needs, Constraints)",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "prd_generator_agent",
+      "type": "Agent",
+      "label": "PRD Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697260681d92f5e2dd22fad6",
+      "position": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "id": "prd_output",
+      "type": "Output",
+      "label": "Structured PRD Output",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "prd_generator_agent"
+    },
+    {
+      "source": "prd_generator_agent",
+      "target": "prd_output"
+    }
+  ]
+}
